@@ -1,0 +1,868 @@
+{
+  "tool": "xmonthly",
+  "generated_at": "2026-12-26T08:41:47Z",
+  "window": {
+    "start_utc": "2026-11-26T03:57:11.664911+00:00",
+    "end_utc": "2026-12-26T03:57:11.664911+00:00",
+    "timezone": "Australia/Sydney"
+  },
+  "target": {
+    "id": "1468387185330356226",
+    "id_str": "1468387185330356226",
+    "username": "cirnosad",
+    "display_name": "Korobochka (コロボ) 🇦🇺✝️🇷🇺",
+    "url": "https://x.com/cirnosad",
+    "bio": "The Dumb△ss of Donbass. Ice fairy hunting lunatic shrine maidens.\nWarning: Extreme baka individual. ニュータイプ\nI do this for you Nasrallah,Maya,Darya,Aaron,Sinwar.",
+    "location": "Donbass (2010)",
+    "joined": "2021-12-08T01:10:07Z",
+    "followers": 140337,
+    "following": 1049,
+    "posts": 328608,
+    "media_count": 23847,
+    "verified": false,
+    "blue_verified": true,
+    "profile_image": "https://pbs.twimg.com/profile_images/1773828557510516736/ivLOvqtS_normal.png",
+    "banner": "https://pbs.twimg.com/profile_banners/1468387185330356226/1638971837"
+  },
+  "include_replies": false,
+  "source": "Authenticated X web search (from:/since:/until:/filter operators)",
+  "counts": {
+    "total": 4459,
+    "kinds": {
+      "post": 263,
+      "quote": 602,
+      "retweet": 3552,
+      "thread": 42
+    },
+    "retweets": 3552,
+    "posts": 263,
+    "quotes": 602,
+    "threads": 42,
+    "replies": 0,
+    "unique_retweeted_accounts": 1656,
+    "media_items": 2046,
+    "top_retweeted_accounts": [
+      [
+        "cirnohappy",
+        76
+      ],
+      [
+        "Revedelune9",
+        75
+      ],
+      [
+        "Partisangirl",
+        56
+      ],
+      [
+        "Maximus_Honkmus",
+        55
+      ],
+      [
+        "beffjezos",
+        54
+      ],
+      [
+        "cirnosad",
+        46
+      ],
+      [
+        "biteme_suckas",
+        32
+      ],
+      [
+        "RabbiJeffx",
+        31
+      ],
+      [
+        "ahmadslmanz",
+        30
+      ],
+      [
+        "GavMcCracken",
+        29
+      ],
+      [
+        "nightwave_x",
+        28
+      ],
+      [
+        "Ibrahim___Yemen",
+        28
+      ],
+      [
+        "SprinterReport",
+        27
+      ],
+      [
+        "asuka_aryan",
+        27
+      ],
+      [
+        "kevinnbass",
+        24
+      ],
+      [
+        "Ansel_libert",
+        24
+      ],
+      [
+        "RenegadeOomfie",
+        23
+      ],
+      [
+        "HealthRanger",
+        22
+      ],
+      [
+        "IranObserver0",
+        22
+      ],
+      [
+        "ME_Observer_",
+        21
+      ]
+    ],
+    "topic_counts": {
+      "AI/science": 2750,
+      "Anime": 220,
+      "Geopolitics": 1944,
+      "Other": 646
+    },
+    "topic_combinations": [
+      {
+        "topics": [
+          "AI/science"
+        ],
+        "count": 1693
+      },
+      {
+        "topics": [
+          "AI/science",
+          "Geopolitics"
+        ],
+        "count": 968
+      },
+      {
+        "topics": [
+          "Geopolitics"
+        ],
+        "count": 932
+      },
+      {
+        "topics": [
+          "Other"
+        ],
+        "count": 646
+      },
+      {
+        "topics": [
+          "Anime"
+        ],
+        "count": 120
+      },
+      {
+        "topics": [
+          "AI/science",
+          "Anime"
+        ],
+        "count": 56
+      },
+      {
+        "topics": [
+          "AI/science",
+          "Anime",
+          "Geopolitics"
+        ],
+        "count": 33
+      },
+      {
+        "topics": [
+          "Anime",
+          "Geopolitics"
+        ],
+        "count": 11
+      }
+    ],
+    "topic_multi_label": 1068,
+    "topic_only_other": 646,
+    "topic_with_requested": 3813,
+    "topic_untagged": 0,
+    "topic_methods": [
+      "xmonthly-rules-2026-12-26-v5"
+    ],
+    "ocr": {
+      "entries": 3235,
+      "entries_with_text": 1703,
+      "entries_used_for_tags": 1695,
+      "unique_media": 2840,
+      "unique_media_with_text": 1493,
+      "events_with_text": 1321,
+      "events_used_for_tags": 1314,
+      "source_counts": {
+        "event": 2046,
+        "quoted": 1189
+      },
+      "source_text_counts": {
+        "event": 1017,
+        "quoted": 686
+      },
+      "media_type_counts": {
+        "gif": 44,
+        "photo": 2395,
+        "video": 796
+      },
+      "status_counts": {
+        "empty": 1532,
+        "ok": 1703
+      },
+      "engines": [
+        "tesseract-5.5.6"
+      ],
+      "language_sets": [
+        "eng+chi_sim+chi_tra+jpn+ara+kor+rus+fas+spa+por+fra+deu+ita+nld+dan+pol+tur+cat+swe+nor+fin+est+lit+lav+ron+hat+eus+ind+tgl"
+      ],
+      "confidence_for_tags": 50.0
+    },
+    "all_stored_rows_including_outside_window": 4750,
+    "jobs_total": 39,
+    "jobs_done": 39,
+    "jobs_not_done": 0
+  },
+  "topics": {
+    "labels": [
+      "AI/science",
+      "Anime",
+      "Geopolitics",
+      "Other"
+    ],
+    "requested_labels": [
+      "AI/science",
+      "Anime",
+      "Geopolitics"
+    ],
+    "fallback_label": "Other",
+    "counts": {
+      "AI/science": 2750,
+      "Anime": 220,
+      "Geopolitics": 1944,
+      "Other": 646
+    },
+    "with_requested_label": 3813,
+    "only_other": 646,
+    "multi_label_events": 1068,
+    "untagged": 0,
+    "methods": [
+      "xmonthly-rules-2026-12-26-v5"
+    ],
+    "combinations": [
+      {
+        "topics": [
+          "AI/science"
+        ],
+        "count": 1693
+      },
+      {
+        "topics": [
+          "AI/science",
+          "Geopolitics"
+        ],
+        "count": 968
+      },
+      {
+        "topics": [
+          "Geopolitics"
+        ],
+        "count": 932
+      },
+      {
+        "topics": [
+          "Other"
+        ],
+        "count": 646
+      },
+      {
+        "topics": [
+          "Anime"
+        ],
+        "count": 120
+      },
+      {
+        "topics": [
+          "AI/science",
+          "Anime"
+        ],
+        "count": 56
+      },
+      {
+        "topics": [
+          "AI/science",
+          "Anime",
+          "Geopolitics"
+        ],
+        "count": 33
+      },
+      {
+        "topics": [
+          "Anime",
+          "Geopolitics"
+        ],
+        "count": 11
+      }
+    ],
+    "note": "Multi-label tags from explicit keyword/domain cues. Counts overlap; Other is the fallback when no strong cue matched."
+  },
+  "ocr": {
+    "engines": [
+      "tesseract-5.5.6"
+    ],
+    "language_sets": [
+      "eng+chi_sim+chi_tra+jpn+ara+kor+rus+fas+spa+por+fra+deu+ita+nld+dan+pol+tur+cat+swe+nor+fin+est+lit+lav+ron+hat+eus+ind+tgl"
+    ],
+    "confidence_for_tags": 50.0,
+    "counts": {
+      "media_entries": 3235,
+      "media_entries_with_text": 1703,
+      "media_entries_used_for_tags": 1695,
+      "unique_media": 2840,
+      "unique_media_with_text": 1493,
+      "events_with_text": 1321,
+      "events_used_for_tags": 1314
+    },
+    "by_source": {
+      "event": 2046,
+      "quoted": 1189
+    },
+    "by_source_with_text": {
+      "event": 1017,
+      "quoted": 686
+    },
+    "by_media_type": {
+      "gif": 44,
+      "photo": 2395,
+      "video": 796
+    },
+    "by_status": {
+      "empty": 1532,
+      "ok": 1703
+    },
+    "scope": "Attached photos and GIF/video thumbnails in events, quoted posts, and nested quotes. Full video frames are not scanned. Link-preview and article images are not part of this OCR pass.",
+    "note": "Extracted text is stored separately in ocr.jsonl and in each record's ocr array with event and source-post provenance. Tags use OCR text at or above the confidence threshold."
+  },
+  "jobs": [
+    {
+      "key": "main:2026-12-27",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-27 until:2026-12-27",
+      "since_date": "2026-12-27",
+      "until_date": "2026-12-27",
+      "status": "done",
+      "count": 0,
+      "started_at": "2026-12-26T03:57:21.443274Z",
+      "finished_at": "2026-12-26T03:57:22.849720Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-26",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-26 until:2026-12-26",
+      "since_date": "2026-12-26",
+      "until_date": "2026-12-26",
+      "status": "done",
+      "count": 190,
+      "started_at": "2026-12-26T03:57:23.850838Z",
+      "finished_at": "2026-12-26T03:57:32.619473Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-25",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-25 until:2026-12-25",
+      "since_date": "2026-12-25",
+      "until_date": "2026-12-25",
+      "status": "done",
+      "count": 202,
+      "started_at": "2026-12-26T03:57:33.619674Z",
+      "finished_at": "2026-12-26T03:57:43.174242Z",
+      "error": null
+    },
+    {
+      "key": "thread:2026-12-25:2026-12-27",
+      "kind": "thread",
+      "query": "from:cirnosad filter:replies to:cirnosad since:2026-12-25 until:2026-12-27",
+      "since_date": "2026-12-25",
+      "until_date": "2026-12-27",
+      "status": "done",
+      "count": 5,
+      "started_at": "2026-12-26T05:42:29.327662Z",
+      "finished_at": "2026-12-26T05:42:31.354133Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-24",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-24 until:2026-12-24",
+      "since_date": "2026-12-24",
+      "until_date": "2026-12-24",
+      "status": "done",
+      "count": 331,
+      "started_at": "2026-12-26T03:57:44.174664Z",
+      "finished_at": "2026-12-26T04:11:30.120983Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-23",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-23 until:2026-12-23",
+      "since_date": "2026-12-23",
+      "until_date": "2026-12-23",
+      "status": "done",
+      "count": 391,
+      "started_at": "2026-12-26T04:11:31.123696Z",
+      "finished_at": "2026-12-26T04:11:46.950848Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-22",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-22 until:2026-12-22",
+      "since_date": "2026-12-22",
+      "until_date": "2026-12-22",
+      "status": "done",
+      "count": 115,
+      "started_at": "2026-12-26T04:11:47.955699Z",
+      "finished_at": "2026-12-26T04:11:53.835823Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-21",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-21 until:2026-12-21",
+      "since_date": "2026-12-21",
+      "until_date": "2026-12-21",
+      "status": "done",
+      "count": 362,
+      "started_at": "2026-12-26T04:11:54.837706Z",
+      "finished_at": "2026-12-26T04:26:44.760501Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-20",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-20 until:2026-12-20",
+      "since_date": "2026-12-20",
+      "until_date": "2026-12-20",
+      "status": "done",
+      "count": 338,
+      "started_at": "2026-12-26T04:26:45.761680Z",
+      "finished_at": "2026-12-26T04:26:59.960213Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-19",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-19 until:2026-12-19",
+      "since_date": "2026-12-19",
+      "until_date": "2026-12-19",
+      "status": "done",
+      "count": 250,
+      "started_at": "2026-12-26T04:27:00.960675Z",
+      "finished_at": "2026-12-26T04:41:43.680283Z",
+      "error": null
+    },
+    {
+      "key": "thread:2026-12-19:2026-12-25",
+      "kind": "thread",
+      "query": "from:cirnosad filter:replies to:cirnosad since:2026-12-19 until:2026-12-25",
+      "since_date": "2026-12-19",
+      "until_date": "2026-12-25",
+      "status": "done",
+      "count": 14,
+      "started_at": "2026-12-26T05:42:32.354573Z",
+      "finished_at": "2026-12-26T05:42:33.823508Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-18",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-18 until:2026-12-18",
+      "since_date": "2026-12-18",
+      "until_date": "2026-12-18",
+      "status": "done",
+      "count": 8,
+      "started_at": "2026-12-26T04:41:44.682668Z",
+      "finished_at": "2026-12-26T04:41:46.271873Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-17",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-17 until:2026-12-17",
+      "since_date": "2026-12-17",
+      "until_date": "2026-12-17",
+      "status": "done",
+      "count": 55,
+      "started_at": "2026-12-26T04:41:47.272663Z",
+      "finished_at": "2026-12-26T04:41:50.859235Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-16",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-16 until:2026-12-16",
+      "since_date": "2026-12-16",
+      "until_date": "2026-12-16",
+      "status": "done",
+      "count": 90,
+      "started_at": "2026-12-26T04:41:51.860456Z",
+      "finished_at": "2026-12-26T04:41:57.755958Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-15",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-15 until:2026-12-15",
+      "since_date": "2026-12-15",
+      "until_date": "2026-12-15",
+      "status": "done",
+      "count": 42,
+      "started_at": "2026-12-26T04:41:58.756690Z",
+      "finished_at": "2026-12-26T04:42:01.550650Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-14",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-14 until:2026-12-14",
+      "since_date": "2026-12-14",
+      "until_date": "2026-12-14",
+      "status": "done",
+      "count": 44,
+      "started_at": "2026-12-26T04:42:02.551663Z",
+      "finished_at": "2026-12-26T04:42:05.635159Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-13",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-13 until:2026-12-13",
+      "since_date": "2026-12-13",
+      "until_date": "2026-12-13",
+      "status": "done",
+      "count": 132,
+      "started_at": "2026-12-26T04:42:06.636399Z",
+      "finished_at": "2026-12-26T04:42:12.912652Z",
+      "error": null
+    },
+    {
+      "key": "thread:2026-12-13:2026-12-19",
+      "kind": "thread",
+      "query": "from:cirnosad filter:replies to:cirnosad since:2026-12-13 until:2026-12-19",
+      "since_date": "2026-12-13",
+      "until_date": "2026-12-19",
+      "status": "done",
+      "count": 12,
+      "started_at": "2026-12-26T05:42:34.824663Z",
+      "finished_at": "2026-12-26T05:42:36.747730Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-12",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-12 until:2026-12-12",
+      "since_date": "2026-12-12",
+      "until_date": "2026-12-12",
+      "status": "done",
+      "count": 105,
+      "started_at": "2026-12-26T04:42:13.913931Z",
+      "finished_at": "2026-12-26T04:56:51.352995Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-11",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-11 until:2026-12-11",
+      "since_date": "2026-12-11",
+      "until_date": "2026-12-11",
+      "status": "done",
+      "count": 85,
+      "started_at": "2026-12-26T04:56:52.354371Z",
+      "finished_at": "2026-12-26T04:56:56.820090Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-10",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-10 until:2026-12-10",
+      "since_date": "2026-12-10",
+      "until_date": "2026-12-10",
+      "status": "done",
+      "count": 90,
+      "started_at": "2026-12-26T04:56:57.821359Z",
+      "finished_at": "2026-12-26T04:57:02.344730Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-09",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-09 until:2026-12-09",
+      "since_date": "2026-12-09",
+      "until_date": "2026-12-09",
+      "status": "done",
+      "count": 181,
+      "started_at": "2026-12-26T04:57:03.345970Z",
+      "finished_at": "2026-12-26T04:57:11.671056Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-08",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-08 until:2026-12-08",
+      "since_date": "2026-12-08",
+      "until_date": "2026-12-08",
+      "status": "done",
+      "count": 183,
+      "started_at": "2026-12-26T04:57:12.672438Z",
+      "finished_at": "2026-12-26T04:57:22.520864Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-07",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-07 until:2026-12-07",
+      "since_date": "2026-12-07",
+      "until_date": "2026-12-07",
+      "status": "done",
+      "count": 34,
+      "started_at": "2026-12-26T04:57:23.521674Z",
+      "finished_at": "2026-12-26T04:57:26.048674Z",
+      "error": null
+    },
+    {
+      "key": "thread:2026-12-07:2026-12-13",
+      "kind": "thread",
+      "query": "from:cirnosad filter:replies to:cirnosad since:2026-12-07 until:2026-12-13",
+      "since_date": "2026-12-07",
+      "until_date": "2026-12-13",
+      "status": "done",
+      "count": 16,
+      "started_at": "2026-12-26T05:42:37.748913Z",
+      "finished_at": "2026-12-26T05:42:39.636978Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-06",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-06 until:2026-12-06",
+      "since_date": "2026-12-06",
+      "until_date": "2026-12-06",
+      "status": "done",
+      "count": 73,
+      "started_at": "2026-12-26T04:57:27.049873Z",
+      "finished_at": "2026-12-26T05:12:03.652869Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-05",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-05 until:2026-12-05",
+      "since_date": "2026-12-05",
+      "until_date": "2026-12-05",
+      "status": "done",
+      "count": 45,
+      "started_at": "2026-12-26T05:12:04.653678Z",
+      "finished_at": "2026-12-26T05:12:07.994572Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-04",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-04 until:2026-12-04",
+      "since_date": "2026-12-04",
+      "until_date": "2026-12-04",
+      "status": "done",
+      "count": 48,
+      "started_at": "2026-12-26T05:12:08.995662Z",
+      "finished_at": "2026-12-26T05:12:12.500815Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-03",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-03 until:2026-12-03",
+      "since_date": "2026-12-03",
+      "until_date": "2026-12-03",
+      "status": "done",
+      "count": 43,
+      "started_at": "2026-12-26T05:12:13.502043Z",
+      "finished_at": "2026-12-26T05:12:16.197665Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-02",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-02 until:2026-12-02",
+      "since_date": "2026-12-02",
+      "until_date": "2026-12-02",
+      "status": "done",
+      "count": 46,
+      "started_at": "2026-12-26T05:12:17.198919Z",
+      "finished_at": "2026-12-26T05:12:20.717579Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-12-01",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-12-01 until:2026-12-01",
+      "since_date": "2026-12-01",
+      "until_date": "2026-12-01",
+      "status": "done",
+      "count": 129,
+      "started_at": "2026-12-26T05:12:21.718663Z",
+      "finished_at": "2026-12-26T05:12:27.378195Z",
+      "error": null
+    },
+    {
+      "key": "thread:2026-12-01:2026-12-07",
+      "kind": "thread",
+      "query": "from:cirnosad filter:replies to:cirnosad since:2026-12-01 until:2026-12-07",
+      "since_date": "2026-12-01",
+      "until_date": "2026-12-07",
+      "status": "done",
+      "count": 2,
+      "started_at": "2026-12-26T05:42:40.638150Z",
+      "finished_at": "2026-12-26T05:42:43.115908Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-11-30",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-11-30 until:2026-11-30",
+      "since_date": "2026-11-30",
+      "until_date": "2026-11-30",
+      "status": "done",
+      "count": 211,
+      "started_at": "2026-12-26T05:12:28.379414Z",
+      "finished_at": "2026-12-26T05:27:09.697589Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-11-29",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-11-29 until:2026-11-29",
+      "since_date": "2026-11-29",
+      "until_date": "2026-11-29",
+      "status": "done",
+      "count": 221,
+      "started_at": "2026-12-26T05:27:10.700758Z",
+      "finished_at": "2026-12-26T05:27:21.234850Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-11-28",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-11-28 until:2026-11-28",
+      "since_date": "2026-11-28",
+      "until_date": "2026-11-28",
+      "status": "done",
+      "count": 243,
+      "started_at": "2026-12-26T05:27:22.238664Z",
+      "finished_at": "2026-12-26T05:27:33.972531Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-11-27",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-11-27 until:2026-11-27",
+      "since_date": "2026-11-27",
+      "until_date": "2026-11-27",
+      "status": "done",
+      "count": 73,
+      "started_at": "2026-12-26T05:27:34.973718Z",
+      "finished_at": "2026-12-26T05:27:38.880717Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-11-26",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-11-26 until:2026-11-26",
+      "since_date": "2026-11-26",
+      "until_date": "2026-11-26",
+      "status": "done",
+      "count": 170,
+      "started_at": "2026-12-26T05:27:39.881691Z",
+      "finished_at": "2026-12-26T05:42:19.430160Z",
+      "error": null
+    },
+    {
+      "key": "main:2026-11-25",
+      "kind": "main",
+      "query": "from:cirnosad include:nativeretweets -filter:replies since:2026-11-25 until:2026-11-25",
+      "since_date": "2026-11-25",
+      "until_date": "2026-11-25",
+      "status": "done",
+      "count": 172,
+      "started_at": "2026-12-26T05:42:20.431355Z",
+      "finished_at": "2026-12-26T05:42:28.327190Z",
+      "error": null
+    },
+    {
+      "key": "thread:2026-11-25:2026-12-01",
+      "kind": "thread",
+      "query": "from:cirnosad filter:replies to:cirnosad since:2026-11-25 until:2026-12-01",
+      "since_date": "2026-11-25",
+      "until_date": "2026-12-01",
+      "status": "done",
+      "count": 12,
+      "started_at": "2026-12-26T05:42:44.116670Z",
+      "finished_at": "2026-12-26T05:42:45.960286Z",
+      "error": null
+    }
+  ],
+  "not_done_jobs": [],
+  "search_cap_warnings": [],
+  "zero_result_main_jobs": [],
+  "crawl_result": {
+    "jobs_total": 39,
+    "jobs_done": 39,
+    "jobs_failed": [],
+    "fetched_records": 4750,
+    "request_count": 381,
+    "target": {
+      "id": "1468387185330356226",
+      "id_str": "1468387185330356226",
+      "username": "cirnosad",
+      "display_name": "Korobochka (コロボ) 🇦🇺✝️🇷🇺",
+      "url": "https://x.com/cirnosad",
+      "bio": "The Dumb△ss of Donbass. Ice fairy hunting lunatic shrine maidens.\nWarning: Extreme baka individual. ニュータイプ\nI do this for you Nasrallah,Maya,Darya,Aaron,Sinwar.",
+      "location": "Donbass (2010)",
+      "joined": "2021-12-08T01:10:07Z",
+      "followers": 140337,
+      "following": 1049,
+      "posts": 328608,
+      "media_count": 23847,
+      "verified": false,
+      "blue_verified": true,
+      "profile_image": "https://pbs.twimg.com/profile_images/1773828557510516736/ivLOvqtS_normal.png",
+      "banner": "https://pbs.twimg.com/profile_banners/1468387185330356226/1638971837"
+    }
+  },
+  "files": {
+    "report.html": "data/cirnosad_2026-11-26_to_2026-12-26/report.html",
+    "tweets.jsonl": "data/cirnosad_2026-11-26_to_2026-12-26/tweets.jsonl",
+    "ocr.jsonl": "data/cirnosad_2026-11-26_to_2026-12-26/ocr.jsonl",
+    "tweets.csv": "data/cirnosad_2026-11-26_to_2026-12-26/tweets.csv",
+    "summary.md": "data/cirnosad_2026-11-26_to_2026-12-26/summary.md",
+    "crawl.log": "data/cirnosad_2026-11-26_to_2026-12-26/crawl.log",
+    "state.sqlite": "data/cirnosad_2026-11-26_to_2026-12-26/state.sqlite"
+  },
+  "notes": [
+    "Replies to other accounts are excluded from the report when include_replies is false.",
+    "Self-thread continuations are requested separately and included by default.",
+    "Retweets are represented by original content, with action_at as the retweet time.",
+    "Native X search covers each local calendar day plus one buffer day on each side; final filtering uses exact UTC timestamps.",
+    "Partial results can be resumed by rerunning with the same --out directory.",
+    "Topic tags are multi-label and may overlap; Other is the fallback for events with no strong category cue.",
+    "OCR text is extracted from attached images and video/GIF thumbnails in events and quoted/nested quotes; full video frames and link-preview images are not scanned."
+  ]
+}
